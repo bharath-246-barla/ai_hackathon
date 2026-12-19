@@ -1,0 +1,3 @@
+source_id,source_name,source_system,file_format,landing_path,active_flag,business_key,incremental_column,date_format,delimiter,silver_table,freshness_sla_minutes,duplicate_policy,invalid_record_policy
+SRC001,erp_harvest,synthetic_erp,csv,/Volumes/barla_kumar/raw_data/raw_files/erp_harvest,true,record_id,source_updated_at,yyyy-MM-dd,COMMA,silver_erp_harvest,60,reject_duplicate_batch,quarantine
+SRC002,partner_shipments,synthetic_partner,csv,/Volumes/barla_kumar/raw_data/raw_files/partner_shipments,true,record_id,source_updated_at,yyyy-MM-dd,COMMA,silver_partner_shipments,30,reject_duplicate_batch,quarantine
